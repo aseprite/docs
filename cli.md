@@ -64,6 +64,7 @@ Options:
                                or save as operation
       --<a href="#tag">tag</a> &lt;name&gt;
       --<a href="#tag">frame-tag</a> &lt;name&gt;       Include tagged frames in the sheet
+      --<a href="#play-subtags">play-subtags</a>           Play subtags and repeats when saving frames
       --<a href="#frame-range">frame-range</a> from,to    Only export frames in the [from,to] range
       --<a href="#ignore-empty">ignore-empty</a>           Do not export empty frames/cels
       --<a href="#merge-duplicates">merge-duplicates</a>       Merge all duplicate frames into one in the sprite sheet
@@ -374,6 +375,15 @@ Exports the frames inside the given tag only. It works for
 Example:
 
     aseprite -b --tag "Run Cycle" several-animations.ase --save-as run-cycle.gif
+
+## --play-subtags
+
+Since **v1.3.8**, plays subtags and repeats when saving the frames
+of an animated sprite.
+
+Example:
+
+    aseprite -b animations.aseprite --play-subtags --save-as output.gif
 
 ## --frame-range
 
